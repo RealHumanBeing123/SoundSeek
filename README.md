@@ -16,6 +16,8 @@ Everything runs on your computer. The sound AI is included (16 MB), so there is 
 - The **slider** sets how strict it is. **Copy files to...** copies the matching files (originals untouched). **Save list** writes a .csv.
 - Only new or changed files are listened to again. Dark mode: View > Theme.
 
+<img width="1920" height="1051" alt="ss11" src="https://github.com/user-attachments/assets/e58a9f6a-dd16-47d3-9358-29d1a7704f9e" />
+
 ## How to run it (Windows)
 
 1. Double-click `install_and_run.bat` the first time. It makes a private Python environment (downloading a private Python 3.12
